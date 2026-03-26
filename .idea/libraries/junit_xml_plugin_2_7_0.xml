@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="junit-xml-plugin-2.7.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/tools/allure-2.7.0/plugins/junit-xml-plugin/junit-xml-plugin-2.7.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
